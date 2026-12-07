@@ -15,7 +15,7 @@
             <Keywords name="Numbers, range"></Keywords>
             <Keywords name="Operators1">&apos; ! &quot; % &amp; ( ) , . : ; [ ] ` { | } + &lt; = &gt;</Keywords>
             <Keywords name="Operators2"></Keywords>
-            <Keywords name="Folders in code1, open">BEGIN:VCALENDAR BEGIN:VEVENT BEGIN:VTODO BEGIN:VJOURNAL BEGIN:VFREEBUSY BEGIN:VTIMEZONE BEGIN:VALARM BEGIN: DAYLIGHT BEGIN:STANDARD</Keywords>
+            <Keywords name="Folders in code1, open">BEGIN:VCALENDAR BEGIN:VEVENT BEGIN:VTODO BEGIN:VJOURNAL BEGIN:VFREEBUSY BEGIN:VTIMEZONE BEGIN:VALARM BEGIN:DAYLIGHT BEGIN:STANDARD</Keywords>
             <Keywords name="Folders in code1, middle"></Keywords>
             <Keywords name="Folders in code1, close">END:VCALENDAR END:VEVENT END:VTODO END:VJOURNAL END:VFREEBUSY END:VTIMEZONE END:VALARM END:DAYLIGHT END:STANDARD</Keywords>
             <Keywords name="Folders in code2, open"></Keywords>
